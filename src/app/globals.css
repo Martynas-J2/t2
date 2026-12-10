@@ -1,0 +1,46 @@
+﻿@import "tailwindcss";
+
+:root {
+  --background: #100f18;
+  --foreground: #f4e8cc;
+  --sro-gold: #d4a84e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--background); color: var(--foreground); font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif; }
+body { overflow: hidden; user-select: none; }
+input, textarea { user-select: text; }
+
+/* Aged bronze and lacquered wood treatment for the MMO panels. */
+main { background: #100f18; }
+main [class*="rounded-lg"][class*="bg-stone-900"] {
+  border-color: rgba(212,168,78,.54);
+  background: linear-gradient(145deg, rgba(37,32,38,.96), rgba(17,16,24,.96));
+  box-shadow: 0 8px 26px rgba(0,0,0,.42), inset 0 1px rgba(255,230,170,.08);
+}
+main [class*="border-amber-500"] { border-color: rgba(212,168,78,.68); }
+main [class*="text-amber-300"] { color: #f0ca78; }
+main [class*="bg-amber-500"] { background-color: #b98532; }
+main [class*="bg-stone-800"] { background-color: #24212a; }
+main input { border-color: rgba(212,168,78,.38); background: #17151e; }
+main button { transition: filter .16s ease, transform .16s ease; }
+main button:hover { filter: brightness(1.13); }
+
+/* Silkroad-style login card */
+main form.rounded-xl {
+  border-color: rgba(212,168,78,.68);
+  background: linear-gradient(155deg, rgba(37,32,38,.98), rgba(17,16,24,.98));
+  box-shadow: 0 24px 80px rgba(0,0,0,.62), inset 0 1px rgba(255,230,170,.12);
+}
+
+@media (max-width: 640px) {
+  main [class*="w-80"] { width: min(19rem, calc(100vw - 2rem)); }
+  main [class*="w-64"] { width: min(16rem, calc(100vw - 2rem)); }
+}
